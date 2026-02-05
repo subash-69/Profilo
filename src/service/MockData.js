@@ -2,11 +2,11 @@
 
 let profileData = {
     personalInfo: {
-        name: 'Santosh Ghimire',
-        title: 'Sr. Software Engineer',
-        email: 'santoshghi650@gmail.com',
-        phone: '+977 9843529908',
-        location: 'Bhaktapur, Nepal',
+        name: 'Subash Shrestha',
+        title: 'Student',
+        email: 'sthasubash3454@gmail.com',
+        phone: '+977 9761629868',
+        location: 'Kathmandu, Nepal',
         bio: 'Passionate developer with 5+ years of experience building scalable web applications. Love coding, teaching, and contributing to open source projects.',
         // profilePicture: 'https://images.unsplash.com/photo-1695927621677-ec96e048dce2?h=400&w=400&fit=crop'
         profilePicture:'https://plus.unsplash.com/premium_photo-1689568126014-06fea9d5d341?w=500&auto=format&fit=crop'
