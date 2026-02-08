@@ -4,6 +4,7 @@ import Card from '../components/common/Card'
 import { mockAPI } from '../service/MockData';
 import { useState } from 'react';
 import './Profile.css';
+import { Link } from 'react-router-dom';
 
 function Profile() {
 
@@ -21,9 +22,13 @@ function Profile() {
     const { personalInfo, education, workExperience, projects, hobbies } = profile;
 
     return (
+
+    
         <div className="profile-container">
+            
             {/* Hero Section */}
             <section className="profile-hero">
+                <Link to="/login" className="profile-login-link">Login</Link>
                 <div className="profile-hero-content">
                     <div className="profile-picture-wrapper">
                         <img
